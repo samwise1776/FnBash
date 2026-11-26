@@ -4,6 +4,8 @@
 ---
 - Execute shell commands with exec()
 - Kill processes with kill()
+- Log to the console with print()
+- Comments with -- 
 ---
 
 ## Syntax
